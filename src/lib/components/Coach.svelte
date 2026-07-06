@@ -29,7 +29,7 @@
           <div class="achievement">Former professional player — Caribbean Premier League</div>
           <div class="achievement">UEFA A License — Head of Academy Recruitment</div>
           <div class="achievement">CONCACAF Youth Championship coaching staff (2018, 2022)</div>
-          <div class="achievement">Placed athletes at Penn State, Georgetown, UCLA, and more</div>
+          <div class="achievement">Placed athletes at Brooklyn College, Georgetown, UCLA, and more</div>
           <div class="achievement">Nationally certified sports performance & S&C specialist</div>
         </div>
       </div>

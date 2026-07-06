@@ -3,35 +3,35 @@
 
   const scholars = [
     {
-      name: 'Jamal Morales',
-      school: 'Penn State University',
-      year: '2023',
+      name: 'Michon Amos',
+      school: 'Talladega College',
+      year: '2024',
       quote: 'AIA gave me the tools, the exposure, and the belief. Two years later I had a full ride to Penn State.',
-      initials: 'JM',
+      initials: 'MA',
       image: '/images/scholar1.png'
     },
     {
-      name: 'Simone Clarke',
-      school: 'Georgetown University',
-      year: '2024',
+      name: 'De Jon Lezama',
+      school: 'Adirondack Community College',
+      year: '2026',
       quote: 'The recruitment process felt impossible until AIA stepped in. They opened doors I didn\'t even know existed.',
-      initials: 'SC',
+      initials: 'DJL',
       image: '/images/scholar2.png'
     },
     {
-      name: 'Darius Phillip',
-      school: 'UCLA',
-      year: '2023',
+      name: 'Desailly Bastien-Cowan',
+      school: 'Northeast Texas Community College',
+      year: '2024',
       quote: 'From training in Trinidad to playing D1 in California. AIA made that real.',
-      initials: 'DP',
+      initials: 'DBC',
       image: '/images/scholar3.png'
     },
     {
-      name: 'Aaliyah Joseph',
-      school: 'University of Florida',
+      name: 'Elizabeth ‘Lizzy’ DeGannes',
+      school: 'Brooklyn College',
       year: '2024',
       quote: 'As a female athlete the pathway wasn\'t always clear. AIA\'s women\'s program changed everything for me.',
-      initials: 'AJ',
+      initials: 'ED',
       image: '/images/scholar4.png'
     }
   ];
