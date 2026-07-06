@@ -37,10 +37,10 @@
   ];
 
   const sch_stats = [
-    { n: '35+', l: 'Scholarships Secured' },
-    { n: '$2M+', l: 'Total Aid Value' },
-    { n: '18', l: 'Countries Placed' },
-    { n: '72%', l: 'Division I Placements' }
+    { n: '10+', l: 'Scholarships Secured' },
+    { n: '$500k+', l: 'Total Aid Value' },
+    { n: '4', l: 'Countries Placed' },
+    { n: '65%', l: 'Division I Placements' }
   ];
 
   let current = $state(0);
@@ -72,7 +72,7 @@
         <div class="section-label">Scholarship Placement</div>
         <h2 class="section-title">We Open Doors.</h2>
         <p class="section-body">
-          AIA has a proven track record of placing student-athletes at top US universities with significant financial aid. We handle the recruitment process from start to finish — film, outreach, applications, and beyond.
+          AIA has a proven track record of placing student-athletes at top US universities with significant financial aid. We handle the recruitment process from start to finish.
         </p>
       </div>
       <div class="sch-stats">
